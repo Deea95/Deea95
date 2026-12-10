@@ -1,7 +1,9 @@
-# 👋 Hey, I'm Andreea
 
-💻 **Software Engineer | QA Automation Engineer | SQL Developer**
-🏦 Banking Technology · Data Engineering · Test Automation
+# 👋 Hi, I'm Andreea!
+
+### Software Engineer | QA Automation Engineer | SQL Developer
+
+🏦 Banking Technology · Data Engineering · Test Automation  
 📍 Bucharest, Romania
 
 I enjoy building software, automating tests and working with data. My experience combines software development, database technologies, quality assurance and enterprise banking applications.
@@ -16,12 +18,12 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 - 🧪 QA experience since 2019, covering manual testing, automation, regression and end-to-end testing
 - ⚡ Building automated test suites using Cypress and TypeScript
 - 🔌 API testing and validation using Postman and Swagger
-- 🗄️ Strong database experience with SQL Server, MySQL and Oracle PL/SQL
-- 📊 Banking regulatory reporting background: FINREP, COREP, LCR, NSFR and ALMM
+- 🗄️ Database experience with SQL Server, MySQL and Oracle SQL/PLSQL
+- 📊 Banking regulatory reporting: FINREP, COREP, LCR, NSFR and ALMM
 - 🤖 RPA and workflow automation with UiPath and Power Automate
 - 📈 Data analysis, validation, reconciliation and Power BI reporting
-- 🛠️ Building personal full-stack applications with Flask, SQL Server, Node.js and MySQL
-- 💡 Interested in clean architecture, practical automation and maintainable solutions
+- 🛠️ Building full-stack applications with Flask, SQL Server, Node.js and MySQL
+- 💡 Interested in clean architecture, test automation and maintainable solutions
 
 ---
 
@@ -29,38 +31,45 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 
 ### 💻 Programming & Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,flask,nodejs,express,js,ts,cs,html,css,angular](https://skillicons.dev/icons?i=java,spring,python,flask,nodejs,express,js,ts,cs,html,css,angular)" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🗄️ Databases & Data
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" />
-\</p>
-
-**Also:** Microsoft SQL Server · Oracle SQL · PL/SQL · Entity Framework · Power BI
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### 🧪 QA & Test Automation
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,selenium,postman,ts](https://skillicons.dev/icons?i=cypress,selenium,postman,ts)" />
-\</p>
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-**Also:** Swagger · REST API Testing · Manual Testing · Regression Testing · E2E Testing · Database Testing
+**Testing areas:** Manual Testing · E2E Testing · Regression Testing · API Testing · Database Testing · Functional Testing
 
 ### 🤖 RPA & Automation
 
-- UiPath
-- Microsoft Power Automate
-- Workflow Automation
-- Process Automation
+![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
 
 ### 🔧 Tools & Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
@@ -75,9 +84,9 @@ My testing experience includes:
 - **Browser Automation** — Selenium
 - **API Testing** — REST APIs, Postman and Swagger
 - **Database Testing** — SQL queries, data integrity and reconciliation checks
-- **Security Validation** — basic XSS and SQL Injection testing
 - **Defect Management** — bug reporting, reproduction and validation
 - **Test Scenarios** — designing and maintaining reusable automated test cases
+- **Regression Testing** — validating application behavior after changes
 
 I enjoy combining testing knowledge with development and database skills to identify issues beyond the user interface.
 
@@ -97,35 +106,26 @@ My experience also includes working with banking-related systems, data processin
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Deea95\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deea95\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Streak"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
----
-
-## 📈 Activity Graph
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/>
-\</p>
-
----
-
-## 🏆 GitHub Profile Summary
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95\&theme=tokyonight)" width="100%" alt="GitHub Profile Summary"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🔵 NBD Forum
-
-*Full-Stack Web Application*
+**Full-Stack Web Application**
 
 An internal communication and event-management platform developed with Flask and SQL Server.
 
@@ -138,19 +138,16 @@ An internal communication and event-management platform developed with Flask and
 - Followed categories and personalized dashboards
 - GDPR data export functionality
 - Custom HTML email notification templates
-- Extensive Cypress E2E test suite covering registration, login, navigation, calendar, GDPR and security scenarios
+- Cypress E2E test suite covering registration, login, navigation, calendar, GDPR and security scenarios
 
 **Technologies:** Python · Flask · SQL Server · JavaScript · HTML · CSS · Cypress · TypeScript
 
-> 🔒 Private repository — personal development project
-
 ### 🛒 Smart Price Market
-
-*Price & Receipt Tracking Application*
+**Price & Receipt Tracking Application**
 
 A web application designed to manage grocery receipts, stores and purchase history.
 
-- Flask + SQL Server backend
+- Flask and SQL Server backend
 - Receipt and store CRUD operations
 - Dynamic store management
 - Weekly shopping dashboard
@@ -160,11 +157,8 @@ A web application designed to manage grocery receipts, stores and purchase histo
 
 **Technologies:** Python · Flask · SQL Server · JavaScript · Cypress
 
-> 🔒 Private repository — personal development project
-
 ### 📋 Contacte Companii
-
-*HR Contact & Job Application Management*
+**HR Contact & Job Application Management**
 
 A web application designed to organize HR contacts and streamline job application tracking.
 
@@ -178,11 +172,8 @@ A web application designed to organize HR contacts and streamline job applicatio
 
 **Technologies:** Node.js · Express.js · MySQL · JavaScript · HTML · CSS
 
-> 🔒 Private repository — personal development project
-
 ### 🕒 NBD Pontaj
-
-*Timesheet & HR Tracking Application*
+**Timesheet & HR Tracking Application**
 
 A standalone employee time-tracking and HR management application.
 
@@ -195,11 +186,8 @@ A standalone employee time-tracking and HR management application.
 
 **Technologies:** Python · Flask · SQL Server · JavaScript · HTML · CSS
 
-> 🔒 Private repository — personal development project
-
 ### 🔒 Data Processing Tool
-
-*Data Processing & Comparison*
+**Data Processing & Comparison**
 
 A data-processing application inspired by banking and regulatory reporting workflows.
 
@@ -209,8 +197,6 @@ A data-processing application inspired by banking and regulatory reporting workf
 - Structured validation and reporting workflows
 
 **Technologies:** Java · SQL
-
-> 🔒 Private repository — internal / personal project
 
 ---
 
@@ -261,20 +247,14 @@ A data-processing application inspired by banking and regulatory reporting workf
 
 ## 🌐 Connect with Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/andreea-valentina-i-135181152/](https://www.linkedin.com/in/andreea-valentina-i-135181152/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
-
-💼 Interested in software engineering, QA automation, database technologies and building practical applications.
+<p align="center">
+  <a href="https://www.linkedin.com/in/andreea-valentina-i-135181152/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
 
 ---
 
-## ✨ Dev Quote
-
-> "Keep it simple. SQL clean, logic clear." 💙
-
-\<p align="center">
-&#x20; \<i>Building, testing, learning and improving — one project at a time.\</i>
-\</p>
+<p align="center">
+  <i>Building, testing, learning and improving — one project at a time.</i>
+</p>
