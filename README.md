@@ -131,6 +131,17 @@ My experience also includes working with banking-related systems, data processin
   />
 </p>
 
+
+## 📈 Project Portfolio KPIs
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Featured_Projects-5-6C63FF?style=for-the-badge" alt="5 Featured Projects" />
+  <img src="https://img.shields.io/badge/Web_Applications-4-239120?style=for-the-badge" alt="4 Web Applications" />
+  <img src="https://img.shields.io/badge/Cypress_E2E_Projects-2-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="2 Cypress E2E Projects" />
+  <img src="https://img.shields.io/badge/Data_Processing_Tools-1-007ACC?style=for-the-badge" alt="1 Data Processing Tool" />
+</p>
+
+
 ---
 
 ## 🚀 Featured Projects
