@@ -14,7 +14,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 
 - 💻 Software development experience with Java, Python, JavaScript, TypeScript and C#
 - 🧪 QA experience since 2019, covering manual testing, automation, regression and end-to-end testing
-- ⚡ Building automated test suites using Cypress and TypeScript
+- ⚡ Building automated test suites using Cypress, Playwright and TypeScript
 - 🔌 API testing and validation using Postman and Swagger
 - 🗄️ Strong database experience with SQL Server, MySQL and Oracle PL/SQL
 - 📊 Banking regulatory reporting background: FINREP, COREP, LCR, NSFR and ALMM
@@ -36,7 +36,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 ### 🗄️ Databases & Data
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite](https://skillicons.dev/icons?i=mysql,postgres,sqlite)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" />
 \</p>
 
 **Also:** Microsoft SQL Server · Oracle SQL · PL/SQL · Entity Framework · Power BI
@@ -44,7 +44,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 ### 🧪 QA & Test Automation
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,selenium,ts,postman](https://skillicons.dev/icons?i=cypress,selenium,ts,postman)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,selenium,postman,ts](https://skillicons.dev/icons?i=cypress,selenium,postman,ts)" />
 \</p>
 
 **Also:** Playwright · Swagger · REST API Testing · Manual Testing · Regression Testing · E2E Testing · Database Testing
@@ -100,25 +100,29 @@ My experience also includes working with banking-related systems, data processin
 ## 📊 GitHub Stats
 
 \<p align="center">
-&#x20; \<img src=".github/stats/top_languages.png" width="48%" alt="Top Languages"/>
-&#x20; \<img src=".github/stats/top_repos.png" width="48%" alt="Top Repositories"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Deea95\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/>
 \</p>
 
-\<p align="center">   \<img src=".github/stats/commits_per_month.png" width="80%" alt="Monthly Commits"/> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-streak-stats-eight.vercel.app?user=Deea95&theme=tokyonight&hide_border=true](https://github-readme-streak-stats-eight.vercel.app?user=Deea95\&theme=tokyonight\&hide_border=true)" height="160" alt="GitHub Streak"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deea95\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Streak"/>
+\</p>
 
 ---
 
 ## 📈 Activity Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/>
+\</p>
 
 ---
 
 ## 🏆 GitHub Profile Summary
 
-\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95\&theme=tokyonight)" width="100%" alt="GitHub Profile Summary"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95\&theme=tokyonight)" width="100%" alt="GitHub Profile Summary"/>
+\</p>
 
 ---
 
@@ -271,8 +275,6 @@ A data-processing application inspired by banking and regulatory reporting workf
 ## ✨ Dev Quote
 
 > "Keep it simple. SQL clean, logic clear." 💙
-
----
 
 \<p align="center">
 &#x20; \<i>Building, testing, learning and improving — one project at a time.\</i>
