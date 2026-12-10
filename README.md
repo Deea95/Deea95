@@ -110,17 +110,19 @@ My experience also includes working with banking-related systems, data processin
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+
+## 📈 Activity Graph
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="Andreea's GitHub Activity Graph"
+  />
+</p>
 
 ---
 
