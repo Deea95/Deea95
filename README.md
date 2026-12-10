@@ -14,7 +14,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 
 - 💻 Software development experience with Java, Python, JavaScript, TypeScript and C#
 - 🧪 QA experience since 2019, covering manual testing, automation, regression and end-to-end testing
-- ⚡ Building automated test suites using Cypress, Playwright and TypeScript
+- ⚡ Building automated test suites using Cypress and TypeScript
 - 🔌 API testing and validation using Postman and Swagger
 - 🗄️ Strong database experience with SQL Server, MySQL and Oracle PL/SQL
 - 📊 Banking regulatory reporting background: FINREP, COREP, LCR, NSFR and ALMM
@@ -47,7 +47,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 &#x20; \<img src="[https://skillicons.dev/icons?i=cypress,selenium,postman,ts](https://skillicons.dev/icons?i=cypress,selenium,postman,ts)" />
 \</p>
 
-**Also:** Playwright · Swagger · REST API Testing · Manual Testing · Regression Testing · E2E Testing · Database Testing
+**Also:** Swagger · REST API Testing · Manual Testing · Regression Testing · E2E Testing · Database Testing
 
 ### 🤖 RPA & Automation
 
@@ -72,7 +72,7 @@ My testing experience includes:
 
 - **Manual Testing** — functional, exploratory and regression testing
 - **E2E Automation** — Cypress and TypeScript
-- **Browser Automation** — Playwright and Selenium
+- **Browser Automation** — Selenium
 - **API Testing** — REST APIs, Postman and Swagger
 - **Database Testing** — SQL queries, data integrity and reconciliation checks
 - **Security Validation** — basic XSS and SQL Injection testing
@@ -99,14 +99,9 @@ My experience also includes working with banking-related systems, data processin
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Deea95\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Deea95&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Deea95\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Deea95\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deea95\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Deea95&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Deea95\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Streak"/> \</p>
 
 ---
 
@@ -255,7 +250,7 @@ A data-processing application inspired by banking and regulatory reporting workf
 
 ## 🌱 Currently Exploring
 
-- Advanced QA Automation with Cypress and Playwright
+- Advanced QA Automation with Cypress
 - API automation and backend testing
 - SQL performance optimization
 - Full-stack application architecture
@@ -266,7 +261,11 @@ A data-processing application inspired by banking and regulatory reporting workf
 
 ## 🌐 Connect with Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/andreea-valentina-i-135181152/](https://www.linkedin.com/in/andreea-valentina-i-135181152/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn"/>   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/andreea-valentina-i-135181152/](https://www.linkedin.com/in/andreea-valentina-i-135181152/)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+\</p>
 
 💼 Interested in software engineering, QA automation, database technologies and building practical applications.
 
