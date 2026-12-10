@@ -14,7 +14,7 @@ With 5+ years of experience in IT and QA experience since 2019, I work across di
 
 - 💻 Software development experience with Java, Python, JavaScript, TypeScript and C#
 - 🧪 QA experience since 2019, covering manual testing, automation, regression and end-to-end testing
-- ⚡ Building automated test suites using Cypress, Playwright and TypeScript
+- ⚡ Building automated test suites using Cypress and TypeScript
 - 🔌 API testing and validation using Postman and Swagger
 - 🗄️ Strong database experience with SQL Server, MySQL and Oracle PL/SQL
 - 📊 Banking regulatory reporting background: FINREP, COREP, LCR, NSFR and ALMM
