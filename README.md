@@ -1,132 +1,279 @@
 # 👋 Hey, I'm Andreea
 
-💻 Software Engineer / SQL Developer · 🏦 Banking Regulatory Reporting · 📍 Bucharest, Romania
+💻 **Software Engineer | QA Automation Engineer | SQL Developer**
+🏦 Banking Technology · Data Engineering · Test Automation
+📍 Bucharest, Romania
+
+I enjoy building software, automating tests and working with data. My experience combines software development, database technologies, quality assurance and enterprise banking applications.
+
+With 5+ years of experience in IT and QA experience since 2019, I work across different areas of technology — from backend development and SQL databases to automated testing, API validation and full-stack applications.
 
 ---
 
 ## 🚀 About Me
 
-- 💡 I work with **Java, SQL & Python** on banking-adjacent and internal enterprise projects
-- 🖥️ I build full-stack web apps — Flask/SQL Server backends with SPA frontends, plus C#/Entity Framework/Angular
-- 🌐 Recently deep in **RPA & test automation** — UiPath, Power Automate, and Cypress/TypeScript E2E suites
-- 📊 Background in banking regulatory reporting: FINREP, COREP, LCR, NSFR, ALMM
-- 📈 Comfortable with Power BI for reporting/dashboards
-- ⚡ I prefer clean, simple code with no unnecessary complexity — and Romanian-first UI/comments in my own projects
+- 💻 Software development experience with Java, Python, JavaScript, TypeScript and C#
+- 🧪 QA experience since 2019, covering manual testing, automation, regression and end-to-end testing
+- ⚡ Building automated test suites using Cypress, Playwright and TypeScript
+- 🔌 API testing and validation using Postman and Swagger
+- 🗄️ Strong database experience with SQL Server, MySQL and Oracle PL/SQL
+- 📊 Banking regulatory reporting background: FINREP, COREP, LCR, NSFR and ALMM
+- 🤖 RPA and workflow automation with UiPath and Power Automate
+- 📈 Data analysis, validation, reconciliation and Power BI reporting
+- 🛠️ Building personal full-stack applications with Flask, SQL Server, Node.js and MySQL
+- 💡 Interested in clean architecture, practical automation and maintainable solutions
 
 ---
 
 ## 🧰 Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,flask,nodejs,express,js,ts,cs,mysql,cypress,css" />
-</p>
+### 💻 Programming & Development
 
-**Also:** SQL Server · Oracle PL/SQL · Power BI · UiPath · Power Automate
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,flask,nodejs,express,js,ts,cs,html,css,angular](https://skillicons.dev/icons?i=java,spring,python,flask,nodejs,express,js,ts,cs,html,css,angular)" />
+\</p>
+
+### 🗄️ Databases & Data
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite](https://skillicons.dev/icons?i=mysql,postgres,sqlite)" />
+\</p>
+
+**Also:** Microsoft SQL Server · Oracle SQL · PL/SQL · Entity Framework · Power BI
+
+### 🧪 QA & Test Automation
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,selenium,ts,postman](https://skillicons.dev/icons?i=cypress,selenium,ts,postman)" />
+\</p>
+
+**Also:** Playwright · Swagger · REST API Testing · Manual Testing · Regression Testing · E2E Testing · Database Testing
+
+### 🤖 RPA & Automation
+
+- UiPath
+- Microsoft Power Automate
+- Workflow Automation
+- Process Automation
+
+### 🔧 Tools & Platforms
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea)" />
+\</p>
+
+---
+
+## 🧪 QA & Test Automation
+
+Quality assurance is an important part of my professional experience.
+
+My testing experience includes:
+
+- **Manual Testing** — functional, exploratory and regression testing
+- **E2E Automation** — Cypress and TypeScript
+- **Browser Automation** — Playwright and Selenium
+- **API Testing** — REST APIs, Postman and Swagger
+- **Database Testing** — SQL queries, data integrity and reconciliation checks
+- **Security Validation** — basic XSS and SQL Injection testing
+- **Defect Management** — bug reporting, reproduction and validation
+- **Test Scenarios** — designing and maintaining reusable automated test cases
+
+I enjoy combining testing knowledge with development and database skills to identify issues beyond the user interface.
+
+---
+
+## 🏦 Banking & Data Experience
+
+My experience also includes working with banking-related systems, data processing and regulatory reporting.
+
+- FINREP, COREP, LCR, NSFR and ALMM
+- SQL Server and Oracle database environments
+- Data validation and reconciliation
+- Stored procedures and complex SQL queries
+- Financial data processing and reporting
+- Enterprise applications and CRM workflows
+- Power BI dashboards and reporting
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src=".github/stats/top_languages.png" width="48%"/>
-  <img src=".github/stats/top_repos.png" width="48%"/>
-</p>
+\<p align="center">
+&#x20; \<img src=".github/stats/top_languages.png" width="48%" alt="Top Languages"/>
+&#x20; \<img src=".github/stats/top_repos.png" width="48%" alt="Top Repositories"/>
+\</p>
 
-<p align="center">
-  <img src=".github/stats/commits_per_month.png" width="80%"/>
-</p>
+\<p align="center">   \<img src=".github/stats/commits_per_month.png" width="80%" alt="Monthly Commits"/> \</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Deea95&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-> 🔄 Graficele de mai sus sunt generate automat de <code>generate_stats.py</code> — actualizează-le local sau printr-un GitHub Action ca să rămână la zi.
+\<p align="center">   \<img src="[https://github-readme-streak-stats-eight.vercel.app?user=Deea95&theme=tokyonight&hide_border=true](https://github-readme-streak-stats-eight.vercel.app?user=Deea95\&theme=tokyonight\&hide_border=true)" height="160" alt="GitHub Streak"/> \</p>
 
 ---
 
 ## 📈 Activity Graph
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="Andreea's GitHub Activity Graph"
-  />
-</p>
-
+\<p align="center">   \<img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Deea95\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/> \</p>
 
 ---
 
-## 🏆 Achievements
+## 🏆 GitHub Profile Summary
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95&theme=tokyonight"/>
-</p>
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Deea95\&theme=tokyonight)" width="100%" alt="GitHub Profile Summary"/> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔵 NBD Forum *(Full-Stack Web App)*
-- 🔹 Internal communication & event-management platform, grown into a full SPA with admin panel
-- 🔹 **Flask + SQL Server** backend, real-time messaging (SSE), calendar with notifications, GDPR data export
-- 🔹 Moderator role system, user management, personalized post-login dashboard with widgets & followed categories
-- 🔹 12 new HTML email notification templates (dark navy style) with a two-level admin selector — recently shipped
-- 🔹 Extensive **Cypress E2E test suite**: registration, login, navigation, calendar, GDPR, security (XSS/SQLi), chat
-> 🔒 Private repository — internal / personal project
+### 🔵 NBD Forum
 
-### 📋 Contacte Companii — Asistent de căutare job
-- 🔹 Aplicație web **Node.js + Express + MySQL** pentru gestionarea contactelor HR pe parcursul căutării unui job
-- 🔹 Adaugi contacte HR (companie, email, domeniu, comentariu), editabile/ștergibile oricând
-- 🔹 Trimiți email către unul sau mai multe contacte deodată, pentru o poziție anume, opțional legată de un job salvat
-- 🔹 **Notificări automate** cu clopoțel și counter de necitite, când primești răspuns de la un contact salvat
-- 🔹 Salvezi profilul LinkedIn al fiecărui contact
-- 🔹 Status rapid per contact — *Email trimis / Mesaj LinkedIn trimis / A răspuns* — cu istoric complet (timeline) al acțiunilor
-- 🔹 Modul de **Joburi & Aplicații**: link, titlu, companie, status (Găsit → Aplicat → Interviu → Respins/Ofertă), dată aplicare
-> 🔒 Private repository — personal project
+*Full-Stack Web Application*
 
-### 🕒 NBD Pontaj *(Timesheet & HR Tracking App)*
-- 🔹 Standalone **Flask + SQL Server** app, built with the same architectural patterns as NBD Forum but its own independent schema & authentication
-- 🔹 **Modulul Pontaj** — evidența orelor lucrate zilnic per angajat
-- 🔹 **Modulul Concedii** — gestionarea cererilor și evidența zilelor de concediu
-- 🔹 **Modulul Prezența birou** — tracking prezență fizică la birou vs. remote
-> 🔒 Private repository
+An internal communication and event-management platform developed with Flask and SQL Server.
 
-### 🛒 Smart Price Market *(Price & Receipt Tracking Web App)*
-- 🔹 Flask + SQL Server app for tracking grocery receipts, stores & purchases over time
-- 🔹 Full **CRUD pentru bonuri (receipts) și magazine (stores)**, cu management dinamic al magazinelor
-- 🔹 Widget de dashboard cu cumpărăturile săptămânale
-- 🔹 Originally built as a **JavaFX desktop app**, later migrated to a Flask web stack
-> 🔒 Private repository
+- Flask backend with SQL Server database
+- Single Page Application architecture
+- JWT-based authentication and user management
+- Admin panel with role-based permissions
+- Real-time messaging using Server-Sent Events (SSE)
+- Calendar and event management with notifications
+- Followed categories and personalized dashboards
+- GDPR data export functionality
+- Custom HTML email notification templates
+- Extensive Cypress E2E test suite covering registration, login, navigation, calendar, GDPR and security scenarios
+
+**Technologies:** Python · Flask · SQL Server · JavaScript · HTML · CSS · Cypress · TypeScript
+
+> 🔒 Private repository — personal development project
+
+### 🛒 Smart Price Market
+
+*Price & Receipt Tracking Application*
+
+A web application designed to manage grocery receipts, stores and purchase history.
+
+- Flask + SQL Server backend
+- Receipt and store CRUD operations
+- Dynamic store management
+- Weekly shopping dashboard
+- Purchase history and price comparison
+- Data validation and automated testing
+- Originally developed as a JavaFX desktop application and later migrated to a web architecture
+
+**Technologies:** Python · Flask · SQL Server · JavaScript · Cypress
+
+> 🔒 Private repository — personal development project
+
+### 📋 Contacte Companii
+
+*HR Contact & Job Application Management*
+
+A web application designed to organize HR contacts and streamline job application tracking.
+
+- Manage HR contacts with company, email, domain and notes
+- Send emails to individual or multiple HR contacts
+- Associate contacts with saved job opportunities
+- Notification system with unread counters
+- LinkedIn profile tracking
+- Contact status management and activity timeline
+- Job application pipeline: Found → Applied → Interview → Rejected / Offer
+
+**Technologies:** Node.js · Express.js · MySQL · JavaScript · HTML · CSS
+
+> 🔒 Private repository — personal development project
+
+### 🕒 NBD Pontaj
+
+*Timesheet & HR Tracking Application*
+
+A standalone employee time-tracking and HR management application.
+
+- Daily working-hours tracking per employee
+- Annual leave request and management module
+- Leave balance tracking
+- Office attendance monitoring
+- Remote vs. on-site presence tracking
+- Independent database schema and authentication
+
+**Technologies:** Python · Flask · SQL Server · JavaScript · HTML · CSS
+
+> 🔒 Private repository — personal development project
 
 ### 🔒 Data Processing Tool
-- 🔹 Advanced **data processing & price comparison** tool
-- 🔹 Detects differences between datasets / reporting periods
-- 🔹 Built with **Java & SQL**, inspired by real-world banking workflows
+
+*Data Processing & Comparison*
+
+A data-processing application inspired by banking and regulatory reporting workflows.
+
+- Dataset comparison across reporting periods
+- Detection of data inconsistencies and differences
+- SQL-based data processing
+- Structured validation and reporting workflows
+
+**Technologies:** Java · SQL
+
 > 🔒 Private repository — internal / personal project
+
+---
+
+## 🧪 Test Automation Projects
+
+### Cypress E2E Testing — NBD Forum
+
+- Registration and authentication workflows
+- Main page navigation
+- Dashboard and followed-items validation
+- Calendar and event management
+- GDPR functionality
+- Security validation
+- Chat and messaging scenarios
+
+### Cypress E2E Testing — Smart Price Market
+
+- Receipt management workflows
+- Store CRUD operations
+- Dashboard validation
+- Data consistency checks
+- User journey automation
+
+**Testing stack:** Cypress · TypeScript · JavaScript · Node.js
 
 ---
 
 ## ⭐ Other Projects
 
-- 🔹 **LinkAcademy-Project** *(Java)* — final application project, tied to my LinkAcademy Java Developer certification
-- 🔹 **Calculator Apps** *(JavaFX)* — multiple UI implementations
-- 🔹 **JavaApplicationsUdemy** *(Java)* — practice & exercises
-- 🔹 **webDevApplicationsGood** *(JavaScript)* — web experiments
-- 🔹 **Calculator_GUI** *(Python)* — recent project
+- **LinkAcademy-Project** — Java application developed as a final project for my Java Developer certification.
+- **Calculator Apps** — JavaFX desktop applications with different UI implementations.
+- **JavaApplicationsUdemy** — Java practice projects and exercises.
+- **webDevApplicationsGood** — JavaScript web development experiments.
+- **Calculator_GUI** — Python desktop GUI application.
 
 ---
 
-## 🌐 Connect with me
+## 🌱 Currently Exploring
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/andreea-valentina-i-135181152/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
+- Advanced QA Automation with Cypress and Playwright
+- API automation and backend testing
+- SQL performance optimization
+- Full-stack application architecture
+- Test automation strategies for enterprise applications
+- AI-assisted development and productivity workflows
+
+---
+
+## 🌐 Connect with Me
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/andreea-valentina-i-135181152/](https://www.linkedin.com/in/andreea-valentina-i-135181152/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn"/>   \</a> \</p>
+
+💼 Interested in software engineering, QA automation, database technologies and building practical applications.
 
 ---
 
 ## ✨ Dev Quote
 
-> *"Keep it simple. SQL clean, logic clear."* 💙
+> "Keep it simple. SQL clean, logic clear." 💙
+
+---
+
+\<p align="center">
+&#x20; \<i>Building, testing, learning and improving — one project at a time.\</i>
+\</p>
