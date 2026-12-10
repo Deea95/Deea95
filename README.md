@@ -142,6 +142,24 @@ My experience also includes working with banking-related systems, data processin
 </p>
 
 
+## 📈 Project Engineering KPIs
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Applications_Analyzed-4-6C63FF?style=for-the-badge" alt="4 Applications Analyzed" />
+  <img src="https://img.shields.io/badge/API_Route_Patterns-235-007ACC?style=for-the-badge" alt="235 API Route Patterns" />
+  <img src="https://img.shields.io/badge/SQL_Table_Definitions-60-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="60 SQL Table Definitions" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Automated_Test_Cases-189-2EA44F?style=for-the-badge" alt="189 Automated Test Cases" />
+  <img src="https://img.shields.io/badge/Test_Spec_Files-54-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="54 Test Spec Files" />
+  <img src="https://img.shields.io/badge/Testing_Frameworks-2-8A2BE2?style=for-the-badge" alt="2 Testing Frameworks" />
+</p>
+
+<p align="center">
+  <sub>Metrics extracted from project source code. Test counts represent declared test cases, not execution results.</sub>
+</p>
+
 ---
 
 ## 🚀 Featured Projects
