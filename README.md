@@ -81,7 +81,7 @@ My testing experience includes:
 
 - **Manual Testing** — functional, exploratory and regression testing
 - **E2E Automation** — Cypress and TypeScript
-- **Browser Automation** — Selenium
+- **Browser Automation** — Cypress
 - **API Testing** — REST APIs, Postman and Swagger
 - **Database Testing** — SQL queries, data integrity and reconciliation checks
 - **Defect Management** — bug reporting, reproduction and validation
